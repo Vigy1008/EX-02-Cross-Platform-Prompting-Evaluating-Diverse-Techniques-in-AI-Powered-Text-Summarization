@@ -250,12 +250,3 @@ Gemini used descriptive bullet points with more detail, improving depth but redu
 # Result:
 
 For summarizing technical articles for undergraduate students, the Context Prompt is the most effective prompting technique. Among the evaluated platforms, ChatGPT delivered the best overall performance due to its concise, coherent, and easy-to-understand summaries, while Gemini excelled in providing detailed explanations and additional context.
-
-
-User experience
-
-# AI Tools Used:
-* ChatGPT
-* Gemini
-
-# Algorithm:
